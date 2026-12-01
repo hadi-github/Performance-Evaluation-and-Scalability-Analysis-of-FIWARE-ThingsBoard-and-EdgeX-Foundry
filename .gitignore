@@ -1,0 +1,63 @@
+# local deployment configuration: `.env` is the one file a deployment edits,
+# `.iotbench-ssh-config` is generated from it by scripts/configure-from-env.sh
+.env
+.iotbench-ssh-config
+deploy/*/.env
+AGENTS.md
+
+# raw results stay out of git; amendment files next to runs are versioned (never edit raw results or manifests)
+results/**
+# module boundary: retained evidence is data, not buildable source
+!results/go.mod
+!results/feasible-campaign/
+results/feasible-campaign/*
+!results/feasible-campaign/run-feasible-campaign.py
+!results/feasible-campaign/operational-ready.md
+!results/feasible-campaign/README.md
+!results/feasible-campaign/PLAN.md
+!results/feasible-campaign/frozen-scope.json
+!results/feasible-campaign/run-matrix.json
+!results/feasible-campaign/scope-matrix.md
+!results/feasible-campaign/make-cell-plans.py
+!results/feasible-campaign/qualify-endpoint.py
+!results/feasible-campaign/qualification*-plan.json
+!results/feasible-campaign/*-final-short-plan.json
+# Owner-amended supplemental attempts: the B0 launcher reads this to authorise
+# r04a/r04b, so a clone without it cannot validate those cells (found 2026-11-14
+# when a fresh clone failed 2 tests that pass on the authoring machine).
+!results/feasible-campaign/supplemental-attempts-*.json
+!results/feasible-campaign/plans/
+results/feasible-campaign/plans/*
+!results/feasible-campaign/plans/*.json
+!results/**/
+!results/**/*.amendment.json
+workloads/**/results/
+
+# generated executables stay out of git
+bin/*
+!bin/.gitkeep
+/benchctl
+
+__pycache__/
+*.pyc
+
+# local documentation skill/handbook for agents
+/DOCUMENTING.md
+/HANDJOB.md
+
+# local agent configuration (no credentials in git)
+/opencode.jsonc
+
+# local generated documentation catalogue
+/DOCUMENTATION-CATALOG.local.md
+
+# raw campaign evidence belongs on a separate evidence branch
+/results/feasible-campaign/evidence/
+
+# rendered from monitoring/prometheus.yml for this deployment
+monitoring/prometheus.rendered.yml
+
+# Local notes and agent configuration
+/research/
+/CLAUDE.md
+/.claude/

@@ -1,0 +1,50 @@
+{
+  "amendment_type": "post_launch_setup_failure_and_safe_cleanup",
+  "run_id": "disp-ex-r03-20261106",
+  "ordinal": 7,
+  "observed_utc": "2026-11-08T09:42:09Z",
+  "original_record_preserved": "run-result.json",
+  "original_verdict_preserved": "NOT_ASSESSED_NO_ANALYSIS",
+  "workload_launch_attempted": false,
+  "offered_messages": 0,
+  "setup_failure": "effective lifecycle/health mismatch: ('edgex', 'core-data')",
+  "readiness_gate": {
+    "pass": true,
+    "devices_per_replica": 1000,
+    "replicas": 2,
+    "core_metadata_restarts": 0,
+    "core_metadata_panics": 0
+  },
+  "original_cleanup_state": "cleanup_verified=false because the pre-traffic exception path did not stop services started by activate(); do not rewrite the original result.",
+  "recovery_cleanup": {
+    "reviewed": true,
+    "operation": "docker compose stop on exact project edgex using /root/iot-bench-deploy-cand-auto20261027/edgex/compose.yaml --profile export",
+    "operation_scope": "stop only; no down, remove, prune or volume deletion",
+    "owned_containers_stopped": 11,
+    "owned_volumes_before": [
+      "edgex_db-data"
+    ],
+    "owned_volumes_after": [
+      "edgex_db-data"
+    ],
+    "other_platform_projects_stopped": 0
+  },
+  "independent_continuation_review": "independent-review-persistent-r08-continuation.json",
+  "next_original_ordinal": 8,
+  "replacement_or_retry": false,
+  "claims": "No platform performance or delivery claim. This is a retained pre-traffic setup/infrastructure failure. The readiness gate passing does not override the subsequent lifecycle/health check failure.",
+  "post_hoc_root_cause_analysis": {
+    "added_utc": "2026-11-10",
+    "added_by": "post-campaign analysis (no re-run, no evidence mutation)",
+    "finding": "Ordinal 7 is most likely a HARNESS FALSE NEGATIVE, not a platform failure. The readiness gate passed cleanly (both replicas, readiness_attempts [1,1], 1000 devices each, core-metadata 0 restarts / 0 panics). The launcher then refused before traffic on check_effective_containers() rejecting \"effective lifecycle/health mismatch: ('edgex','core-data')\".",
+    "mechanism": "That check (run-feasible-campaign.py:247-249) required RestartCount == 0 for every container. But RestartCount is cumulative for the container's whole lifetime and is NOT reset by docker compose stop / up. This campaign persists containers and volumes across ordinals by design (restart: unless-stopped on every service), so a container can carry a historical restart from an EARLIER ordinal while being perfectly healthy for the current one. The check therefore conflated \"restarted at some point\" with \"restarting now\".",
+    "supporting_evidence": [
+      "Readiness gate for this attempt passed: edgex-gate.json pass=true, device_rest[].readiness_attempts=[1,1], devices_accepted=1000 each, core_metadata restarts=0 panics=0.",
+      "The ordinal-15 failure dump (same stack, same persisted containers, two ordinals later) records edgex-core-data-1 restarts=1, showing core-data DOES accumulate a nonzero lifetime restart count on this stack.",
+      "run-result.amendment.json itself already noted \"The readiness gate passing does not override the subsequent lifecycle/health check failure\", i.e. the gate was known to have passed."
+    ],
+    "evidence_gap": "NOT PROVEN. No effective-resources-after.json was written for this attempt (the pre-traffic exception path aborted before the snapshot was saved), so which of the four sub-conditions tripped (Running / OOMKilled / RestartCount / Health) cannot be established retroactively. RestartCount is the most likely candidate given the evidence above, but it remains inference. This analysis does not upgrade the original verdict.",
+    "fix_applied": "run-feasible-campaign.py check_effective_containers() now accepts a restart baseline recorded at pre-traffic admission (admit_restarts=True) and fails only if the count rises DURING the run. Without a baseline the check still requires absolute zero, so it is not weakened.",
+    "effect_on_record": "None. The frozen matrix allows one attempt per cell and attempt_policy forbids retry or replacement, so this attempt stays NOT_ASSESSED_NO_ANALYSIS with zero offered messages. The fix prevents recurrence in a future campaign; it does not recover this cell."
+  }
+}

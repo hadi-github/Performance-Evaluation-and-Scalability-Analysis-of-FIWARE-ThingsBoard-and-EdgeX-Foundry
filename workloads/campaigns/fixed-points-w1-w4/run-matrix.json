@@ -1,0 +1,1804 @@
+{
+ "batch_id": "fixed-points-w1-w4-20261108",
+ "experimental_runs": [
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 1,
+   "plan": "plans/w1dp-tb-r01-20261108.json",
+   "plan_sha256": "094601cd3a1ef3421fd31d9097853fd4230603dd3f859efa6da35dc541f1215b",
+   "platform": "thingsboard",
+   "repetition": 1,
+   "run_id": "w1dp-tb-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 2,
+   "plan": "plans/w1dp-fw-r01-20261108.json",
+   "plan_sha256": "17e5d1f1695f8987392c9730cf92205302974b26b58b492b43daca65f4e55fa0",
+   "platform": "fiware",
+   "repetition": 1,
+   "run_id": "w1dp-fw-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 3,
+   "plan": "plans/w1dp-ex-r01-20261108.json",
+   "plan_sha256": "475ed92f1c0036f5fc698e3242069a42634442228241fae3020351bc67f71d05",
+   "platform": "edgex",
+   "repetition": 1,
+   "run_id": "w1dp-ex-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 4,
+   "plan": "plans/w2dp-fw-r01-20261108.json",
+   "plan_sha256": "adeb770ba5957d200d025cacc942b28ebbaf35010406c777b2d313ffee420a1a",
+   "platform": "fiware",
+   "repetition": 1,
+   "run_id": "w2dp-fw-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 5,
+   "plan": "plans/w2dp-ex-r01-20261108.json",
+   "plan_sha256": "e3a78ecf80ea90a274923f76af5920177b6b8c4809bb3761a0d3845aa4f52164",
+   "platform": "edgex",
+   "repetition": 1,
+   "run_id": "w2dp-ex-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 6,
+   "plan": "plans/w2dp-tb-r01-20261108.json",
+   "plan_sha256": "987833f58836bebbf50555a588a8eb6750d9ed2ae94bf4a415889550509c4217",
+   "platform": "thingsboard",
+   "repetition": 1,
+   "run_id": "w2dp-tb-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 7,
+   "plan": "plans/w3dp-ex-r01-20261108.json",
+   "plan_sha256": "ef40990ea9d15952f7a7e4c963a7d73da4b8871099c3f5a29f845b98c75d7866",
+   "platform": "edgex",
+   "repetition": 1,
+   "run_id": "w3dp-ex-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 8,
+   "plan": "plans/w3dp-tb-r01-20261108.json",
+   "plan_sha256": "2fd6755d27bd6a7037dad8fa7a5056e4dc98f37228bcf9141b16323e7b19d36c",
+   "platform": "thingsboard",
+   "repetition": 1,
+   "run_id": "w3dp-tb-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 9,
+   "plan": "plans/w3dp-fw-r01-20261108.json",
+   "plan_sha256": "346a3730825cd89058d638285eff400800ba80e3d1a94d629d89f216b71771db",
+   "platform": "fiware",
+   "repetition": 1,
+   "run_id": "w3dp-fw-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 10,
+   "plan": "plans/w4dp-tb-r01-20261108.json",
+   "plan_sha256": "b07b95a20d0f617a2fee0b43ead9b0ecfc4af366f4761621944f2ffd31e5f2a7",
+   "platform": "thingsboard",
+   "repetition": 1,
+   "run_id": "w4dp-tb-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 11,
+   "plan": "plans/w4dp-fw-r01-20261108.json",
+   "plan_sha256": "d8965d97181d6396f9ce7c4b876c472bcaedd55b648bd1621ffe68009c070d83",
+   "platform": "fiware",
+   "repetition": 1,
+   "run_id": "w4dp-fw-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 12,
+   "plan": "plans/w4dp-ex-r01-20261108.json",
+   "plan_sha256": "33238f232faff8a1d40e2d94f0681b4ff6239fd8f79b963b822648a583f647a8",
+   "platform": "edgex",
+   "repetition": 1,
+   "run_id": "w4dp-ex-r01-20261108",
+   "seed": 202611061,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 13,
+   "plan": "plans/w2dp-ex-r02-20261108.json",
+   "plan_sha256": "ed683e468b0cadac6a17c3acfbc7d89a53bcb75accd5f22f272f1e37437a3f16",
+   "platform": "edgex",
+   "repetition": 2,
+   "run_id": "w2dp-ex-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 14,
+   "plan": "plans/w2dp-tb-r02-20261108.json",
+   "plan_sha256": "d012a9e84938444dc0bd2675712556df940f725f5d284f7c777ebcd4147f7ebb",
+   "platform": "thingsboard",
+   "repetition": 2,
+   "run_id": "w2dp-tb-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 15,
+   "plan": "plans/w2dp-fw-r02-20261108.json",
+   "plan_sha256": "569cc434c9511362229e22083cd2116f9a80107f33109b14fc65f0c12f89057e",
+   "platform": "fiware",
+   "repetition": 2,
+   "run_id": "w2dp-fw-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 16,
+   "plan": "plans/w3dp-tb-r02-20261108.json",
+   "plan_sha256": "6a2dd11d351cfa4c81d090be9a814f32bf2dded02a3cd06edf3c415ea39f3b49",
+   "platform": "thingsboard",
+   "repetition": 2,
+   "run_id": "w3dp-tb-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 17,
+   "plan": "plans/w3dp-fw-r02-20261108.json",
+   "plan_sha256": "37d29dfcd13f4b9647f111cc5e4afd585fb7c4806f7a99743a120d9633177796",
+   "platform": "fiware",
+   "repetition": 2,
+   "run_id": "w3dp-fw-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 18,
+   "plan": "plans/w3dp-ex-r02-20261108.json",
+   "plan_sha256": "834f749a770fd85c1492314c4b11c3c891c62879a6fd2685734e0398f342c879",
+   "platform": "edgex",
+   "repetition": 2,
+   "run_id": "w3dp-ex-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 19,
+   "plan": "plans/w4dp-fw-r02-20261108.json",
+   "plan_sha256": "2b9eb0f6f3bc1cc70abf861f981126262d48fd09f7552b4241e8e2f49af4902b",
+   "platform": "fiware",
+   "repetition": 2,
+   "run_id": "w4dp-fw-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 20,
+   "plan": "plans/w4dp-ex-r02-20261108.json",
+   "plan_sha256": "cd292d7958b52134246967c22060c4921b03bc7655c8274595414f44b732c9c4",
+   "platform": "edgex",
+   "repetition": 2,
+   "run_id": "w4dp-ex-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 21,
+   "plan": "plans/w4dp-tb-r02-20261108.json",
+   "plan_sha256": "aeaeaa4395b011487870c5072a1b667837da0197f2341a211423927509f5d87c",
+   "platform": "thingsboard",
+   "repetition": 2,
+   "run_id": "w4dp-tb-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 22,
+   "plan": "plans/w1dp-fw-r02-20261108.json",
+   "plan_sha256": "34fe1756763e5a8c101c9f5a34b6a675225381bcf76d9979cb90f7b269021584",
+   "platform": "fiware",
+   "repetition": 2,
+   "run_id": "w1dp-fw-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 23,
+   "plan": "plans/w1dp-ex-r02-20261108.json",
+   "plan_sha256": "6eb7fe55a1d87e6cf1872f29b5254ee8a8eb85b60d3c26d73a7e101fcc8a9214",
+   "platform": "edgex",
+   "repetition": 2,
+   "run_id": "w1dp-ex-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 24,
+   "plan": "plans/w1dp-tb-r02-20261108.json",
+   "plan_sha256": "9485fe42b82deee702bdcb1138c78484a97ff90bc70fa1b2da3b606061efaf76",
+   "platform": "thingsboard",
+   "repetition": 2,
+   "run_id": "w1dp-tb-r02-20261108",
+   "seed": 202611062,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 25,
+   "plan": "plans/w3dp-fw-r03-20261108.json",
+   "plan_sha256": "eda5f83fa5ee5ab8800e182951935040d2c1d5f1bdad49a846f95714e53d234c",
+   "platform": "fiware",
+   "repetition": 3,
+   "run_id": "w3dp-fw-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 26,
+   "plan": "plans/w3dp-ex-r03-20261108.json",
+   "plan_sha256": "707f3c6350257e179465b004d7e0fa698b65d449f082f4fc9a540ef5a09846ca",
+   "platform": "edgex",
+   "repetition": 3,
+   "run_id": "w3dp-ex-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 27,
+   "plan": "plans/w3dp-tb-r03-20261108.json",
+   "plan_sha256": "0e4b99914a9da314300d19c4abd30d0ef52fb168340867c3f893c817a9d1f259",
+   "platform": "thingsboard",
+   "repetition": 3,
+   "run_id": "w3dp-tb-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 28,
+   "plan": "plans/w4dp-ex-r03-20261108.json",
+   "plan_sha256": "c5fff23d5b0aad92e9fbaa65fb5f80edd15eb74b928464dc8ba74a4088f9f4be",
+   "platform": "edgex",
+   "repetition": 3,
+   "run_id": "w4dp-ex-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 29,
+   "plan": "plans/w4dp-tb-r03-20261108.json",
+   "plan_sha256": "14cb02351baf8cc4eb4de19903c5507086ef852bae4020a0cf6383776bc14be2",
+   "platform": "thingsboard",
+   "repetition": 3,
+   "run_id": "w4dp-tb-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 30,
+   "plan": "plans/w4dp-fw-r03-20261108.json",
+   "plan_sha256": "f9a10791924bcc754c63ec9cc2d61046b1d17b36d890c683db17271d12fa8ddb",
+   "platform": "fiware",
+   "repetition": 3,
+   "run_id": "w4dp-fw-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 31,
+   "plan": "plans/w1dp-ex-r03-20261108.json",
+   "plan_sha256": "63a983e30c0168d2a5718ebcc86437af39304e6fccab60fbfdb346a00ac19a0b",
+   "platform": "edgex",
+   "repetition": 3,
+   "run_id": "w1dp-ex-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 32,
+   "plan": "plans/w1dp-tb-r03-20261108.json",
+   "plan_sha256": "97f18c697a56ffd562aac0a8c9a26c8473ff68f0e8ccb628185b855695d61cd3",
+   "platform": "thingsboard",
+   "repetition": 3,
+   "run_id": "w1dp-tb-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 33,
+   "plan": "plans/w1dp-fw-r03-20261108.json",
+   "plan_sha256": "37be8de84c041c9eb639100c7549aeef667f2d2e01ab6db4301eaa24982fc54f",
+   "platform": "fiware",
+   "repetition": 3,
+   "run_id": "w1dp-fw-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 34,
+   "plan": "plans/w2dp-tb-r03-20261108.json",
+   "plan_sha256": "66f008da3fafdc876361f35aa964696bf84d4ac46e9f6968c06e7b3487db0fc2",
+   "platform": "thingsboard",
+   "repetition": 3,
+   "run_id": "w2dp-tb-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 35,
+   "plan": "plans/w2dp-fw-r03-20261108.json",
+   "plan_sha256": "b61d779d3ccba6f3f42cb0f5b1bad4fb3f16732fcfd2177aec78f99d0cda6ea6",
+   "platform": "fiware",
+   "repetition": 3,
+   "run_id": "w2dp-fw-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 36,
+   "plan": "plans/w2dp-ex-r03-20261108.json",
+   "plan_sha256": "27c6617fec28caeed21f5b41757d36f1ebdac60805506f94e7b9bd39c8b7968b",
+   "platform": "edgex",
+   "repetition": 3,
+   "run_id": "w2dp-ex-r03-20261108",
+   "seed": 202611063,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 37,
+   "plan": "plans/w4dp-tb-r04-20261108.json",
+   "plan_sha256": "25746d5762b6ec19be9d01bcb4aef30dc9fb1b61e4a3931c52d00680214565b7",
+   "platform": "thingsboard",
+   "repetition": 4,
+   "run_id": "w4dp-tb-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 38,
+   "plan": "plans/w4dp-fw-r04-20261108.json",
+   "plan_sha256": "e48f29e8a429e68542c2524390514b58256abb9a6e115d590619f5e84fcc76d7",
+   "platform": "fiware",
+   "repetition": 4,
+   "run_id": "w4dp-fw-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 39,
+   "plan": "plans/w4dp-ex-r04-20261108.json",
+   "plan_sha256": "01678b922d3165bbc6710a18237f7b06b353c06f40f9a9177ce450d823420be3",
+   "platform": "edgex",
+   "repetition": 4,
+   "run_id": "w4dp-ex-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 40,
+   "plan": "plans/w1dp-tb-r04-20261108.json",
+   "plan_sha256": "5ef4ecbc25fdca489bd6e3e536d042b3805931bcb5383c11fc6a017197333199",
+   "platform": "thingsboard",
+   "repetition": 4,
+   "run_id": "w1dp-tb-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 41,
+   "plan": "plans/w1dp-fw-r04-20261108.json",
+   "plan_sha256": "326604a16a847025559ae45a18921f96556b96123f470d96266b8328902d6040",
+   "platform": "fiware",
+   "repetition": 4,
+   "run_id": "w1dp-fw-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 42,
+   "plan": "plans/w1dp-ex-r04-20261108.json",
+   "plan_sha256": "0e081027323a4bcc569aa106b9e5b2e58ee3209a165854c74b9c6b817fd2ea36",
+   "platform": "edgex",
+   "repetition": 4,
+   "run_id": "w1dp-ex-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 43,
+   "plan": "plans/w2dp-fw-r04-20261108.json",
+   "plan_sha256": "dcabfc73dd3814df4fc73dc8f3017c9080c14405f2ff1d087a51872eca7f0a18",
+   "platform": "fiware",
+   "repetition": 4,
+   "run_id": "w2dp-fw-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 44,
+   "plan": "plans/w2dp-ex-r04-20261108.json",
+   "plan_sha256": "85a1a158d54ecf85f9e9f1e6ffd6f03f78737237df56f422fdb8b8d75a4dc651",
+   "platform": "edgex",
+   "repetition": 4,
+   "run_id": "w2dp-ex-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 45,
+   "plan": "plans/w2dp-tb-r04-20261108.json",
+   "plan_sha256": "2ac43de801da9cfda28070a75aa7007788929e20d2fc45f56e9975ae00397677",
+   "platform": "thingsboard",
+   "repetition": 4,
+   "run_id": "w2dp-tb-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 46,
+   "plan": "plans/w3dp-ex-r04-20261108.json",
+   "plan_sha256": "0d5d1162d00554dc23495051479113a14e719db55064bb6b73b7a078fcf3130b",
+   "platform": "edgex",
+   "repetition": 4,
+   "run_id": "w3dp-ex-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 47,
+   "plan": "plans/w3dp-tb-r04-20261108.json",
+   "plan_sha256": "b2b16edd7449428ac83d8e0a04f3918eb8d2af329d6d17315fc963b202dad604",
+   "platform": "thingsboard",
+   "repetition": 4,
+   "run_id": "w3dp-tb-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 48,
+   "plan": "plans/w3dp-fw-r04-20261108.json",
+   "plan_sha256": "83f512403283f58d21ce5633d5c12a5113763cb370018ed2c585a759768a3ffc",
+   "platform": "fiware",
+   "repetition": 4,
+   "run_id": "w3dp-fw-r04-20261108",
+   "seed": 202611064,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 49,
+   "plan": "plans/w1dp-fw-r05-20261108.json",
+   "plan_sha256": "537fda970d2273f2911575a4139d6bdcf98fc6d2b32c7fe35b085687e9f76a53",
+   "platform": "fiware",
+   "repetition": 5,
+   "run_id": "w1dp-fw-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 50,
+   "plan": "plans/w1dp-ex-r05-20261108.json",
+   "plan_sha256": "b3c1319645f1b54d0909aa8690afb8fa0be6349fa06d26dca681b22861692ebb",
+   "platform": "edgex",
+   "repetition": 5,
+   "run_id": "w1dp-ex-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 51,
+   "plan": "plans/w1dp-tb-r05-20261108.json",
+   "plan_sha256": "50dae793c135c3b16588996485d4661d305857a2e1fafa8abc35ea9dae4c9bd1",
+   "platform": "thingsboard",
+   "repetition": 5,
+   "run_id": "w1dp-tb-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 52,
+   "plan": "plans/w2dp-ex-r05-20261108.json",
+   "plan_sha256": "026856fb508c8d9f2edd9ac8ba452664d329358d33205a6c464760026432717a",
+   "platform": "edgex",
+   "repetition": 5,
+   "run_id": "w2dp-ex-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 53,
+   "plan": "plans/w2dp-tb-r05-20261108.json",
+   "plan_sha256": "0d59c2e9be75df967c83ec257bf825233fd8dfbc3a5b1d9aee52c89ac0fb8610",
+   "platform": "thingsboard",
+   "repetition": 5,
+   "run_id": "w2dp-tb-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 54,
+   "plan": "plans/w2dp-fw-r05-20261108.json",
+   "plan_sha256": "8214d214c3cd3b3515d9a57d6b692f0f838c22899b86954a45d60234cef0d8a7",
+   "platform": "fiware",
+   "repetition": 5,
+   "run_id": "w2dp-fw-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 55,
+   "plan": "plans/w3dp-tb-r05-20261108.json",
+   "plan_sha256": "e10a233d4c31db1ef79a0291205c04c3b7d66af2e9542ba0f97b0e1eaa422a55",
+   "platform": "thingsboard",
+   "repetition": 5,
+   "run_id": "w3dp-tb-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 56,
+   "plan": "plans/w3dp-fw-r05-20261108.json",
+   "plan_sha256": "4fd550a8bab914a45072cf19cbe27940d1222661befdc8f8cc752642980abe88",
+   "platform": "fiware",
+   "repetition": 5,
+   "run_id": "w3dp-fw-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 57,
+   "plan": "plans/w3dp-ex-r05-20261108.json",
+   "plan_sha256": "1dd51f96d49ae8ef82af9893c3d29bb34724493085d86a7e82538b900016d050",
+   "platform": "edgex",
+   "repetition": 5,
+   "run_id": "w3dp-ex-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "orion",
+     "iot-agent"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 58,
+   "plan": "plans/w4dp-fw-r05-20261108.json",
+   "plan_sha256": "438000bf1068d3e85245ab450e7acc4ab7193fe7bd08726a3193ef7d4264c103",
+   "platform": "fiware",
+   "repetition": 5,
+   "run_id": "w4dp-fw-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "core-data",
+     "device-rest"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 59,
+   "plan": "plans/w4dp-ex-r05-20261108.json",
+   "plan_sha256": "60f5462b94a7c8b70ee38314e6bc7f04ec885d321b3551e3baf31df2311142b4",
+   "platform": "edgex",
+   "repetition": 5,
+   "run_id": "w4dp-ex-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 1,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 60,
+   "plan": "plans/w4dp-tb-r05-20261108.json",
+   "plan_sha256": "284295c0d1c0f2ca1f1275a3cae8b2f7a9b1617e7b863bf0a08fd1150f65c364",
+   "platform": "thingsboard",
+   "repetition": 5,
+   "run_id": "w4dp-tb-r05-20261108",
+   "seed": 202611065,
+   "workload_id": "W4"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 61,
+   "plan": "plans/w1dp-tb-r06-20261108.json",
+   "plan_sha256": "39ac7e41d568caa1d73b09fb2ec897f35a62cddf086700dfff5eca49d7e1facc",
+   "platform": "thingsboard",
+   "repetition": 6,
+   "run_id": "w1dp-tb-r06-20261108",
+   "seed": 202611066,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 30000,
+   "expected_warmup_messages": 15000,
+   "ordinal": 62,
+   "plan": "plans/w1dp-tb-r07-20261108.json",
+   "plan_sha256": "41f368608c3a3885fdd668eb1b90c7362fcd6bc420f8b51c11d4176fc2a48c39",
+   "platform": "thingsboard",
+   "repetition": 7,
+   "run_id": "w1dp-tb-r07-20261108",
+   "seed": 202611067,
+   "workload_id": "W1"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 63,
+   "plan": "plans/w2dp-tb-r06-20261108.json",
+   "plan_sha256": "ef6e3901b0e60033eb4be8d6551407ffabce42a70d7e8dd27d1ecdca45580a68",
+   "platform": "thingsboard",
+   "repetition": 6,
+   "run_id": "w2dp-tb-r06-20261108",
+   "seed": 202611066,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 64,
+   "plan": "plans/w2dp-tb-r07-20261108.json",
+   "plan_sha256": "285ae1b424d05d044d0c8db9d349450541637fcc3b0ca142dd2b148af0e5ec23",
+   "platform": "thingsboard",
+   "repetition": 7,
+   "run_id": "w2dp-tb-r07-20261108",
+   "seed": 202611067,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 65,
+   "plan": "plans/w3dp-tb-r06-20261108.json",
+   "plan_sha256": "d00ce5d35c5b0c8676c319d28f2db3714dac789dcc8dce4b6270553f5ef6756a",
+   "platform": "thingsboard",
+   "repetition": 6,
+   "run_id": "w3dp-tb-r06-20261108",
+   "seed": 202611066,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 66,
+   "plan": "plans/w3dp-tb-r07-20261108.json",
+   "plan_sha256": "90107c90fd4f6b87d4069a386e2d9a312bf13f0c775a4110e3da22fe305f982c",
+   "platform": "thingsboard",
+   "repetition": 7,
+   "run_id": "w3dp-tb-r07-20261108",
+   "seed": 202611067,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 67,
+   "plan": "plans/w2dp-tb-r08-20261108.json",
+   "plan_sha256": "03543a272ca9d19d723d3c28652578c1225681ac29bbe346965ec2ad291d51c3",
+   "platform": "thingsboard",
+   "repetition": 8,
+   "run_id": "w2dp-tb-r08-20261108",
+   "seed": 202611068,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 68,
+   "plan": "plans/w2dp-tb-r09-20261108.json",
+   "plan_sha256": "6302e6bb44aa5f6aa1427d9f294cb0434d042b521e963f8dc943107a6b930293",
+   "platform": "thingsboard",
+   "repetition": 9,
+   "run_id": "w2dp-tb-r09-20261108",
+   "seed": 202611069,
+   "workload_id": "W2"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 69,
+   "plan": "plans/w3dp-tb-r08-20261108.json",
+   "plan_sha256": "bf215098cc242a61ae837936bcbda7f7ccd6f81bdf8ae8c6532cf8e656fa0af5",
+   "platform": "thingsboard",
+   "repetition": 8,
+   "run_id": "w3dp-tb-r08-20261108",
+   "seed": 202611068,
+   "workload_id": "W3"
+  },
+  {
+   "deployment": {
+    "application_cpu_budget_k": 2,
+    "application_cpu_pool": "4-5",
+    "per_replica_memory_and_images": "unchanged from qualified B0; verify effective values before/after each run",
+    "replicas_per_replicated_service": 2,
+    "replicated_services": [
+     "tb-core",
+     "tb-rule-engine",
+     "tb-http-transport"
+    ],
+    "same_haproxy_ingress": true,
+    "supporting_tiers": "unchanged; retain actual resources and reused database state"
+   },
+   "execution_status": "BLOCKED_PENDING_VARIANT_RELEASE",
+   "expected_measurement_messages": 15000,
+   "expected_warmup_messages": 7500,
+   "ordinal": 70,
+   "plan": "plans/w3dp-tb-r09-20261108.json",
+   "plan_sha256": "5bc98f67a2c7551992ae603b6ec8373353dd480bd16d408391b2b0d772f12c9d",
+   "platform": "thingsboard",
+   "repetition": 9,
+   "run_id": "w3dp-tb-r09-20261108",
+   "seed": 202611069,
+   "workload_id": "W3"
+  }
+ ],
+ "pool_policy_revision": {
+  "b0_impact": "none - the rule reproduces 150 at 25/s, so every B0 cell and every W2/W3/W4 cell is pool-identical",
+  "change": "generator pool is derived from rate x timeout with 10% headroom, rounded up to 50",
+  "decided_by": "owner instruction to raise the pool when the limit is a framework artifact rather than a platform limit",
+  "evidence": [
+   "ThingsBoard qualification w1-qual-tb-20261110c recorded implied_in_flight_at_p99 = 243 against a 150 pool",
+   "the same run needed ~11 VUs in measurement once warm, and dropped nothing there",
+   "FIWARE qualification w1-qual-fw-20261110c dropped only during a 30 s latency stall, not at steady state",
+   "B0 peak was 125 (ThingsBoard) and 16 (FIWARE) at 25/s, so the 150 cap never bound any B0 cell"
+  ],
+  "not_claimed": "This is not a platform capacity claim and does not authorize a throughput claim above the fixed points.",
+  "revision": "2026-11-10-generator-pool-v2",
+  "scope": "generator concurrency only; no platform-side resource or deployment setting changes",
+  "supersedes": "fixed 150/150 VUs per scenario (dispatch-integrity-v1)",
+  "w1_impact": "W1 50/s moves 150 -> 300; this is the pool W1 always required (rate x timeout = 250)"
+ },
+ "schema_version": 1,
+ "scope_sha256": "ec8e5c77837b2efbb713d5d1f90e811dccf09fee4761b0f82c62a701bff7ceda",
+ "status": "PROPOSED_NOT_LAUNCH_CLEARED"
+}

@@ -1,0 +1,124 @@
+{
+ "attempt_policy": "Five proposed attempts, not five guaranteed successes. Preserve all IDs, failures and in-progress attempts; no automatic retries or replacement.",
+ "baseline_configuration": {
+  "devices": 1000,
+  "extra_logical_padding_bytes": 0,
+  "replicas_per_replicated_service": 2,
+  "total_messages_per_second": 25
+ },
+ "baseline_files_sha256": {
+  "results/feasible-campaign/frozen-scope.json": "cee82c997f5911cb0619fe6f792689ff4a802d7cb107616a1213157aea08e00a",
+  "results/feasible-campaign/plans/disp-ex-r01-20261106.json": "efd022ad672e1994ba270b2ff1faa404dcbedac44342a76b5c7c3f95acd8a273",
+  "results/feasible-campaign/plans/disp-ex-r02-20261106.json": "5725082cf73ba017cc8148a0de9f298da94ce73d209829324382e34a37caa4ff",
+  "results/feasible-campaign/plans/disp-ex-r03-20261106.json": "f828411f2ffebdf49f4930b16de937e7193168063a68d95df97135b3bf252816",
+  "results/feasible-campaign/plans/disp-ex-r04-20261106.json": "68fc245c1a21cbb1514b253c4a76524c0f118c911afd0954e6e9f6bdea86cee6",
+  "results/feasible-campaign/plans/disp-ex-r05-20261106.json": "a9aa881aaf219ed56b09ff05541999613a9cde4fba82dcc564b1d013a46843c4",
+  "results/feasible-campaign/plans/disp-fw-r01-20261106.json": "d8f8cd55de58ba593ea6abeaa707643b1350940e74b0d380f5418089c3faa4f0",
+  "results/feasible-campaign/plans/disp-fw-r02-20261106.json": "127aeee3816f2b824729fb8de16fc73b6314cffa84105ec5bcfa5e34c6202dbd",
+  "results/feasible-campaign/plans/disp-fw-r03-20261106.json": "c61877f3514336002aa827f7aee7b09ec337690fdaa0bae56d48322a2b351adc",
+  "results/feasible-campaign/plans/disp-fw-r04-20261106.json": "21828d95f14b5e268c679d11c7b1c2f2ef855512a00c3ca7741581ab52cce779",
+  "results/feasible-campaign/plans/disp-fw-r05-20261106.json": "2d463b06c81c649e48d9c65656500a6b40328cf0b47327399dfeee0d5cbea72f",
+  "results/feasible-campaign/plans/disp-tb-r01-20261106.json": "de7b3807c6291740e0c977c00afa038c16f080f3b293311e0ba3de1e36831a4e",
+  "results/feasible-campaign/plans/disp-tb-r02-20261106.json": "950aae09a49f46fe31ec2d44964ecadf62540c7cbc6b66048ac5ead8803ab8a7",
+  "results/feasible-campaign/plans/disp-tb-r03-20261106.json": "db8b25458946081d31a2f37c47690773b1117758bb896961e8f98b11a42d5f64",
+  "results/feasible-campaign/plans/disp-tb-r04-20261106.json": "1e0f715149de98eeb2d5bc8f762d479b3ddb42eba0915f52f313f91c601f40c3",
+  "results/feasible-campaign/plans/disp-tb-r04a-20261109.json": "1e0f715149de98eeb2d5bc8f762d479b3ddb42eba0915f52f313f91c601f40c3",
+  "results/feasible-campaign/plans/disp-tb-r04b-20261109.json": "1e0f715149de98eeb2d5bc8f762d479b3ddb42eba0915f52f313f91c601f40c3",
+  "results/feasible-campaign/plans/disp-tb-r05-20261106.json": "b36df2a1891d5810ce8505f626fafa46a42ee3bbdc80f6035f8a254aebc6514b",
+  "results/feasible-campaign/run-matrix.json": "44bbc3f0d93f8abefffdfb6aa4c12f4321e5002b1ec469a24201c37a59a49704"
+ },
+ "baseline_workload_id": "B0",
+ "batch_id": "fixed-points-w1-w4-20261108",
+ "claim_scope": "Fixed-point comparisons only; no maximum capacity, full scaling curve or cold-start IID claim.",
+ "design_status": "OWNER_APPROVED_CONFIGURATIONS_REPETITION_COUNT_PROPOSED",
+ "edgex_inventory_budget": {
+  "new_experimental_cohort_devices": 25000,
+  "note": "Projection, not a live inventory observation. Include all new diagnostic/qualification cohorts and margin; no deletion. Do not change active B0 or silently raise the limit for W2 alone.",
+  "previous_discovery_limit": 16384,
+  "projected_retained_after_original_b0": 11192,
+  "projected_total_before_new_qualifications": 36192,
+  "status": "BLOCKED_PENDING_LIVE_INVENTORY_AND_COMMON_DISCOVERY_CONFIGURATION_REVIEW"
+ },
+ "endpoint": "application_dispatch_to_first_complete_body_sink_receipt",
+ "execution_authorized": false,
+ "experimental_attempts_proposed": 70,
+ "latency_method": "offline per-message first-receipt join; nearest-rank conditional percentiles plus missing denominators",
+ "proposed_attempts_per_workload_platform": 5,
+ "qualification_policy": "Separate IDs/evidence for diagnostics and qualifications; no such runs count toward the proposed 60 experimental attempts.",
+ "result_grouping": [
+  "workload_id",
+  "platform"
+ ],
+ "schema_version": 1,
+ "seed_by_repetition": [
+  202611061,
+  202611062,
+  202611063,
+  202611064,
+  202611065,
+  202611066,
+  202611067,
+  202611068,
+  202611069
+ ],
+ "shared": {
+  "GOGC": "400",
+  "application_cpu_budget_k": 2,
+  "application_cpu_pool": "4-5",
+  "complete_local_request_ledger": true,
+  "device_selection": "round-robin seq modulo devices",
+  "generator_cpu_pool": "0-1",
+  "generator_pool_by_rate": {
+   "100": 550,
+   "25": 150,
+   "50": 300
+  },
+  "generator_pool_comparability": "At 25/s the rule yields exactly the B0 value (150), so every W2/W3/W4 cell and every B0 cell remains pool-identical. Only W1 (50/s, 300) differs from B0, and W1 differs from B0 in arrival rate anyway, so no fixed-point comparison is broken.",
+  "generator_pool_headroom_factor": 1.1,
+  "generator_pool_policy": "rate-derived: ceil(rate_s * 5000ms/1000 * 1.10 / 50) * 50",
+  "generator_pool_quantum": 50,
+  "generator_pool_rationale": "The VU pool is generator-side concurrency, not a platform capacity claim. A pool smaller than rate x timeout starves the open-loop executor and is reported as dropped_iterations, which is indistinguishable from platform loss. The original fixed 150 satisfied this only at 25/s; at 50/s it demanded 250. 10% headroom is evidence-based: B0 25/s cells peaked at 126 against a theoretical 125.",
+  "isolated_one_platform_at_a_time": true,
+  "keep_alive": true,
+  "late_observation_seconds": 30,
+  "manual_faults": "separate_operator_controlled_batch_not_a_blocker_for_ordinary_runs",
+  "maximum_receipt_drain_seconds": 900,
+  "measurement_seconds": 600,
+  "monitoring_cpu": "3",
+  "open_loop": true,
+  "preserve_devices_and_history": true,
+  "quiet_interval_seconds": 30,
+  "remote_write": "http://127.0.0.1:9090/api/v1/write",
+  "request_timeout_ms": 5000,
+  "same_haproxy_ingress": true,
+  "sink_cpu": "2",
+  "warmup_rate_rule": "same as each workload total_messages_per_second",
+  "warmup_seconds": 300
+ },
+ "variants": {
+  "W1": {
+   "devices": 1000,
+   "extra_logical_padding_bytes": 0,
+   "replicas_per_replicated_service": 2,
+   "total_messages_per_second": 50
+  },
+  "W2": {
+   "devices": 2000,
+   "extra_logical_padding_bytes": 0,
+   "replicas_per_replicated_service": 2,
+   "total_messages_per_second": 25
+  },
+  "W3": {
+   "devices": 1000,
+   "extra_logical_padding_bytes": 1024,
+   "replicas_per_replicated_service": 2,
+   "total_messages_per_second": 25
+  },
+  "W4": {
+   "devices": 1000,
+   "extra_logical_padding_bytes": 0,
+   "replicas_per_replicated_service": 1,
+   "total_messages_per_second": 25
+  }
+ }
+}
